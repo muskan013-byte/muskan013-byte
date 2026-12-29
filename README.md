@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Muskan Kumari! 👋
 
-<!--
-**muskan013-byte/muskan013-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student in Electronics & Communication Engineering (2027) at BIT Mesra.
 
-Here are some ideas to get you started:
+💻 Passionate about AI/ML, Generative AI, and Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently exploring:
+- Python & Java
+- Machine Learning & Deep Learning
+- Large Language Models (LLMs)
+- Data Science & Analytics
+- Full-Stack Development
+
+🚀 I enjoy building real-world projects, solving problems, and exploring emerging technologies.
+
+📫 Let's connect and collaborate!
+- 🔭 I’m currently working on AI/ML projects and software development.
+- 🌱 I’m currently learning Generative AI, LLMs, Python, and Machine Learning.
+- 👯 I’m looking to collaborate on AI/ML, Data Science, and Open-Source projects.
+- 🤔 I’m looking for help with advanced AI/ML concepts and real-world project development.
+- 💬 Ask me about Python, Java, Machine Learning, and Software Development.
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/muskan-kumari-b57b50285/)
+- ⚡ Fun fact: I love turning innovative ideas into real-world technology solutions!
