@@ -21,3 +21,16 @@
 - 💬 Ask me about Python, Java, Machine Learning, and Software Development.
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/muskan-kumari-b57b50285/)
 - ⚡ Fun fact: I love turning innovative ideas into real-world technology solutions!
+## 🛠️ Tech Stack & Skills
+
+### 👩‍💻 Programming Languages
+![My Skills](https://skillicons.dev/icons?i=python,java,c,html,css,js)
+
+### 🤖 AI / ML & Data Science
+![My Skills](https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn)
+
+### 🌐 Web Development
+![My Skills](https://skillicons.dev/icons?i=html,css,js,react,spring)
+
+### ⚙️ Tools & Technologies
+![My Skills](https://skillicons.dev/icons?i=git,github,vscode,idea,linux,mysql)
